@@ -1,0 +1,27 @@
+{
+  "results": [
+    {
+      "host": "192.168.1.101",
+      "network_info": null,
+      "wrk_result": null,
+      "error": "SSH connection failed: unable to read private key: open /home/user/.ssh/id_rsa: The system cannot find the path specified.",
+      "timestamp": "2025-11-23T07:30:12.7160079+08:00"
+    },
+    {
+      "host": "192.168.1.100",
+      "network_info": null,
+      "wrk_result": null,
+      "error": "SSH connection failed: dial tcp 192.168.1.100:22: connectex: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.",
+      "timestamp": "2025-11-23T07:30:12.7160079+08:00"
+    }
+  ],
+  "summary": {
+    "total_servers": 2,
+    "success_count": 0,
+    "failed_count": 2,
+    "avg_rps": 0,
+    "max_rps": 0,
+    "min_rps": 0,
+    "avg_latency": ""
+  }
+}
